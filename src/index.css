@@ -28,3 +28,10 @@ img{
   right: 1rem;
   cursor: pointer;
 }
+.container{
+  margin: auto;
+  width: 300px;
+  padding: 11px;
+  background: lightblue;
+  margin-top: 11px;
+}

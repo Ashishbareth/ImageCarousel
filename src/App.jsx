@@ -1,4 +1,6 @@
-import ImageCarousel from "./ImageCarousel"
+// import ImageCarousel from "./ImageCarousel"
+import FetchAPI from "./FetchAPI"
 export default function App() {
-  return <ImageCarousel/>
+  // return <ImageCarousel/>
+     return <FetchAPI/>
 }
